@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:og="http://ogp.me/ns#">
+  <head>
+    <meta charset="utf-8" />
+<meta
+  name="viewport"
+  content="width=device-width, height=device-height,  initial-scale=1.0, user-scalable=no, user-scalable=0"
+/>
+
+<link rel="stylesheet" href="styles/style.top.css" />
+
+<link rel="manifest" href="manifest.json" />
+
+<link
+  rel="icon"
+  type="image/png"
+  href="favicon-16x16.png"
+  sizes="16x16"
+/>
+<link
+  rel="icon"
+  type="image/png"
+  href="favicon-32x32.png"
+  sizes="32x32"
+/>
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+<meta property="og:title" content="Pomofocus" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://pomofocus.io" />
+<meta
+  property="og:image"
+  content="https://pomofocus.io/images/ogimage.png"
+/>
+
+<!-- Twitter Card Large -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="https://pomofocus.io" />
+<meta name="twitter:title" content="Pomofocus" />
+<meta
+  name="twitter:description"
+  content="An online Pomodoro timer to boost your productivity."
+/>
+<meta
+  name="twitter:image"
+  content="https://pomofocus.io/images/ogimage.png"
+/>
+
+
+<!-- Saashub -->
+<meta name="saashub-verification" content="292uvoz7flke" />
+
+<!-- Adsense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7148610502536353"
+     crossorigin="anonymous"></script>
+    <title>Pomodoro Timer Online - Pomofocus</title>
+    <meta
+      name="description"
+      content="A simple Pomodoro Timer app that works on a desktop & mobile browser. Pomofucus will help you manage your time and let you focus on any tasks such as study, writing, or coding."
+    />
+  </head>
+  <body ontouchstart="">
+    <main>
+      <div id="target">
+        <div class="spinner__wrapper">
+          <div class="spinner__text">Loading</div>
+        </div>
+      </div>
+    </main>
+    <script>
+      try {
+        window.timeWorker = new Worker('js/timeWorker.js');
+        window.tickingWorker = new Worker('js/tickingWorker.js');
+      } catch (error) {
+        console.error('Worker creation failed:', error);
+        window.timeWorker = null;
+        window.tickingWorker = null;
+      }
+    </script>
+
+    <script src="dist/main.bundle.js"></script>
+
+    
+
+<!-- Google tag (gtag.js) -->
+<script
+  async
+  src="https://www.googletagmanager.com/gtag/js?id=G-RJWX36YGT6"
+></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag('js', new Date());
+
+  gtag('config', 'G-RJWX36YGT6');
+</script>
+
+<!-- New Google Signin -->
+<script
+  src="https://accounts.google.com/gsi/client"
+  async
+  defer
+></script>
+  </body>
+</html>
